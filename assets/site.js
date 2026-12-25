@@ -5,12 +5,12 @@
   var POR_VEZ = 20;
   var FAIXAS = [[0, 50], [50, 100], [100, 200], [200, Infinity]];
   var VISOES = {
-    ofertas: { titulo: 'Ofertas', filtro: function (p) { return p.desconto; }, ordem: 'desconto' },
-    'super-ofertas': { titulo: 'Super ofertas: 40% OFF ou mais', filtro: function (p) { return p.desconto >= 40; }, ordem: 'desconto' },
-    'mais-vendidos': { titulo: 'Mais vendidos no Mercado Livre', filtro: function (p) { return p.ranking; }, ordem: 'ranking' },
-    favoritos: { titulo: 'Meus favoritos', filtro: function (p) { return favs.indexOf(p.id) >= 0; } },
-    produtos: { titulo: 'Todos os produtos' }
+    indicacoes: { titulo: 'Todas as indicações' },
+    'mais-procurados': { titulo: 'Mais procurados pela nossa família na fé', filtro: function (p) { return p.ranking; }, ordem: 'ranking', fonte: 'Posições das listas de mais vendidos do Mercado Livre.' },
+    favoritos: { titulo: 'Meus favoritos', filtro: function (p) { return favs.indexOf(p.id) >= 0; } }
   };
+  // Endereços antigos continuam funcionando
+  var ANTIGOS = { produtos: 'indicacoes', ofertas: 'indicacoes', 'super-ofertas': 'indicacoes', 'mais-vendidos': 'mais-procurados' };
   var dados = { categorias: [], produtos: [] };
   var visao = '', limite = POR_VEZ;
   var favs = lerFavs();
@@ -44,42 +44,39 @@
       '<div class="precos">' + (p.preco_original ? '<s><span class="oculto">Preço anterior no anúncio: </span>' + reais(p.preco_original) + '</s>' : '') +
       '<strong>' + reais(p.preco) + '</strong>' + (p.condicao ? ' <small>' + esc(p.condicao) + '</small>' : '') + '</div>' +
       '<p class="consulta">Preço consultado em ' + dia(p.consultado_em) + '<br><a href="' + l + '" ' + LINK + '>Ver preço atual no Mercado Livre</a></p>' +
-      '<div class="acoes"><a class="btn" href="' + l + '" ' + LINK + '>Ver no Mercado Livre</a>' +
+      '<div class="acoes"><a class="btn" href="' + l + '" ' + LINK + '>Ver indicação</a>' +
       '<a class="zap" href="' + esc(zap) + '" target="_blank" rel="noopener" aria-label="Compartilhar ' + esc(p.nome) + ' no WhatsApp">' + ic('i-zap') + '</a></div>' +
       '</article>';
   }
-  function mini(p) {
-    return '<li><a href="' + url(p.link) + '" ' + LINK + '><b>' + esc(p.ranking.posicao) + 'º</b><img src="' + url(p.imagem) + '" alt="" width="72" height="72" loading="lazy">' +
-      '<span>' + esc(p.nome) + '<small>em ' + esc(p.ranking.lista) + '</small></span></a></li>';
+  // ---- Página inicial
+  function produto(id) { return dados.produtos.filter(function (p) { return p.id === id; })[0]; }
+  function precos(p) {
+    return '<div class="precos"><strong>' + reais(p.preco) + '</strong>' + (p.condicao ? ' <small>' + esc(p.condicao) + '</small>' : '') +
+      (p.preco_original ? ' <s><span class="oculto">Preço anterior no anúncio: </span>' + reais(p.preco_original) + '</s>' : '') + '</div>' +
+      '<p class="consulta">Preço consultado em ' + dia(p.consultado_em) + '. Compra feita no Mercado Livre.</p>';
   }
-
-  function alta(p, copia) {
-    return '<a href="' + url(p.link) + '" ' + LINK + (copia ? ' tabindex="-1" aria-hidden="true"' : '') + '>' +
-      '<span class="alta-foto"><img src="' + url(p.imagem) + '" alt="" width="50" height="50"><b>' + esc(p.ranking.posicao) + 'º</b></span>' +
-      '<span class="alta-txt"><span class="alta-nome">' + esc(p.nome) + '</span><strong>' + reais(p.preco) + '</strong><small>' +
-      esc(p.condicao || 'em ' + p.ranking.lista) + '</small></span></a>';
+  function indicacao(i, destaque) {
+    var p = produto(i.id);
+    if (!p) return ''; // saiu do catálogo: some da página inicial também
+    var l = url(p.link), h = destaque ? 'h2' : 'h4';
+    var zap = 'https://wa.me/?text=' + encodeURIComponent('Olha esta indicação: ' + i.titulo + '\n' + p.link);
+    return '<article data-id="' + esc(p.id) + '" class="' + (destaque ? 'hoje-card' : 'card ind') + '">' +
+      '<a class="foto" href="' + l + '" ' + LINK + ' tabindex="-1" aria-hidden="true"><img src="' + url(p.imagem) + '" alt="" width="500" height="500"' + (destaque ? '' : ' loading="lazy"') + ' decoding="async"></a>' +
+      '<div class="ind-txt">' + (destaque ? '<p class="hoje-rotulo">Indicação de hoje</p>' : '') +
+      '<' + h + (destaque ? ' id="t-hoje"' : '') + '><a href="' + l + '" ' + LINK + '>' + esc(i.titulo) + '</a></' + h + '>' +
+      '<p class="frase">' + esc(i.frase) + '</p>' + precos(p) +
+      '<div class="acoes"><a class="btn" href="' + l + '" ' + LINK + ' aria-label="Ver indicação: ' + esc(i.titulo) + '">Ver indicação</a>' +
+      '<a class="zap" href="' + esc(zap) + '" target="_blank" rel="noopener" aria-label="Compartilhar ' + esc(i.titulo) + ' no WhatsApp">' + ic('i-zap') + '</a></div></div></article>';
   }
-  function montarAlta() {
-    var l = ordenar(dados.produtos.filter(function (p) { return p.ranking; }), 'ranking').slice(0, 12);
-    if (!l.length) return;
-    // a lista vai duas vezes para a volta não ter emenda
-    $('#alta-trilho').innerHTML = l.map(function (p) { return alta(p); }).join('') + l.map(function (p) { return alta(p, true); }).join('');
-    $('#alta-trilho').style.setProperty('--tempo', l.length * 5 + 's');
-    $('#alta-data').textContent = 'Preços de ' + dia();
-    $('#alta').hidden = false;
-    // Aparelhos com animações desligadas: em vez de deslizar, a faixa troca de produto a cada 4 segundos
-    var calmo = window.matchMedia('(prefers-reduced-motion: reduce)'), j = $('.alta-janela');
-    setInterval(function () {
-      if (!calmo.matches || $('#alta').classList.contains('parada') || j.matches(':hover, :focus-within')) return;
-      var w = $('#alta-trilho a').offsetWidth;
-      j.scrollLeft = (Math.round(j.scrollLeft / w) + 1) % l.length * w;
-    }, 4000);
+  function montarHome() {
+    var c = dados.curadoria || {};
+    $('#hoje').innerHTML = c.hoje ? indicacao(c.hoje, true) : '';
+    $('#hoje').hidden = !$('#hoje').innerHTML;
+    $('#secoes').innerHTML = (c.secoes || []).map(function (s) {
+      var itens = s.itens.map(function (i) { return indicacao(i); }).join('');
+      return itens ? '<section id="' + esc(s.id) + '"><h3>' + esc(s.titulo) + '</h3><div class="grade-ind">' + itens + '</div></section>' : '';
+    }).join('');
   }
-  $('#alta-pausa').onclick = function () {
-    var parada = $('#alta').classList.toggle('parada');
-    this.setAttribute('aria-label', parada ? 'Continuar a faixa' : 'Pausar a faixa');
-    this.querySelector('use').setAttribute('href', parada ? '#i-tocar' : '#i-pausa');
-  };
 
   function ordenar(l, modo) {
     var f = {
@@ -94,7 +91,7 @@
   function desenhar() {
     var termo = $('#busca').value.trim(), cat = $('#f-cat').value;
     var faixas = $$('[name=preco]:checked').map(function (x) { return FAIXAS[x.value]; });
-    var v = VISOES[visao] || VISOES.produtos, palavras = limpo(termo).split(/\s+/).filter(Boolean);
+    var v = VISOES[visao] || VISOES.indicacoes, palavras = limpo(termo).split(/\s+/).filter(Boolean);
     var l = dados.produtos.filter(function (p) {
       if (v.filtro && !v.filtro(p)) return false;
       if (cat && p.categoria !== cat) return false;
@@ -104,26 +101,27 @@
     l = ordenar(l, $('#ordem').value || v.ordem);
 
     var nFiltros = (cat ? 1 : 0) + faixas.length;
-    var home = !visao && !termo && !nFiltros;
-    $('#home').hidden = !home;
-    $('#banner').hidden = !home;
+    $('#home').hidden = $('#banner').hidden = !!visao;
+    $('#catalogo').hidden = !visao;
+    document.body.classList.toggle('na-home', !visao);
+    $('#lista-fonte').textContent = v.fonte || '';
 
     var titulo = v.titulo;
     if (termo) titulo = 'Resultados para “' + termo + '”';
-    else if (cat) titulo = visao && visao !== 'produtos' ? v.titulo + ' em ' + nomeCat(cat) : nomeCat(cat);
+    else if (cat) titulo = visao !== 'indicacoes' ? v.titulo + ' em ' + nomeCat(cat) : nomeCat(cat);
     $('#lista-titulo').textContent = titulo;
-    $('#lista-conta').textContent = l.length + (l.length === 1 ? ' produto.' : ' produtos.');
+    $('#lista-conta').textContent = l.length + (l.length === 1 ? ' indicação.' : ' indicações.');
     $('#g-lista').innerHTML = l.slice(0, limite).map(card).join('');
     $('#mais').hidden = l.length <= limite;
     $('#vazio').hidden = l.length > 0 || !dados.produtos.length;
     $('#vazio-txt').textContent = visao === 'favoritos' && !favs.length
-      ? 'Você ainda não salvou nenhum produto. Toque no coração de um produto para guardá-lo aqui.'
-      : 'Nenhum produto encontrado. Tente outra palavra ou limpe os filtros.';
+      ? 'Você ainda não salvou nenhuma indicação. Toque no coração para guardá-la aqui.'
+      : 'Nada encontrado. Tente outra palavra ou limpe os filtros.';
     $('#conta-filtros').hidden = !nFiltros;
     $('#conta-filtros').textContent = nFiltros;
-    $('#ver-filtros').textContent = l.length === 1 ? 'Ver 1 produto' : 'Ver ' + l.length + ' produtos';
+    $('#ver-filtros').textContent = l.length === 1 ? 'Ver 1 indicação' : 'Ver ' + l.length + ' indicações';
     $$('#cats a').forEach(function (a) {
-      if (a.dataset.cat === (cat || (visao === 'produtos' ? '' : null))) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      if (a.dataset.cat === (cat || (visao === 'favoritos' ? null : visao))) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
     });
   }
 
@@ -137,20 +135,22 @@
     $$('[name=preco]').forEach(function (x) { x.checked = false; });
   }
 
-  // Endereços: #ofertas, #favoritos, #cat-livros... (o botão Voltar do navegador funciona)
+  // Endereços: #indicacoes, #favoritos, #cat-livros (catálogo); #orar, #familia... (partes da página inicial)
   function rota(inicial) {
-    var h = decodeURIComponent(location.hash.slice(1));
-    if (h && h !== 'inicio' && !VISOES[h] && h.indexOf('cat-') !== 0) return;
+    var h = decodeURIComponent(location.hash.slice(1)), cat = h.indexOf('cat-') === 0;
+    h = ANTIGOS[h] || h;
+    var parte = !VISOES[h] && !cat && h && document.getElementById(h);
+    if (parte && !parte.closest('#home')) return; // rodapé e "pular para o conteúdo": o navegador resolve
     zerar();
-    visao = VISOES[h] ? h : '';
-    if (h.indexOf('cat-') === 0) $('#f-cat').value = h.slice(4);
-    if (h.indexOf('cat-') === 0 && !$('#f-cat').value) $('#f-cat').value = '';
+    visao = VISOES[h] ? h : cat ? 'indicacoes' : '';
+    if (cat) { $('#f-cat').value = h.slice(4); if (!$('#f-cat').value) $('#f-cat').value = ''; }
     limite = POR_VEZ;
     desenhar();
-    if (visao || $('#f-cat').value) irLista(true); else if (!inicial) window.scrollTo(0, 0);
+    setas();
+    if (visao) irLista(true); else if (parte) parte.scrollIntoView(); else if (!inicial) window.scrollTo(0, 0);
   }
   function irLista(foco) {
-    $('#conteudo').scrollIntoView();
+    if (foco) window.scrollTo(0, 0); else $('#conteudo').scrollIntoView();
     if (foco) $('#lista-titulo').focus({ preventScroll: true });
   }
   function filtrou() {
@@ -180,14 +180,12 @@
     $('#abrir-filtros').setAttribute('aria-expanded', abrir);
     $(abrir ? '#fechar-filtros' : '#abrir-filtros').focus({ preventScroll: true });
   }
-  function menuCat(abrir) { $('#lista-cat').hidden = !abrir; $('#btn-cat').setAttribute('aria-expanded', abrir); }
 
   $('#abrir-filtros').onclick = function () { painel(true); };
   $('#fechar-filtros').onclick = $('#veu').onclick = function () { painel(false); };
   $('#ver-filtros').onclick = function () { painel(false); irLista(); };
   $('#abrir-menu').onclick = function () { $('#menu').showModal(); };
-  $('#btn-cat').onclick = function () { menuCat($('#lista-cat').hidden); };
-  $('#busca').addEventListener('input', function () { visao = ''; filtrou(); }); // a busca procura no site todo
+  $('#busca').addEventListener('input', function () { visao = 'indicacoes'; filtrou(); }); // a busca procura no catálogo todo
   $('#form-busca').onsubmit = function (e) { e.preventDefault(); $('#busca').blur(); irLista(); };
   $('#f-cat').onchange = filtrou;
   $('#ordem').onchange = function () { limite = POR_VEZ; desenhar(); };
@@ -200,7 +198,6 @@
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
     if ($('#filtros').classList.contains('aberto')) painel(false);
-    if (!$('#lista-cat').hidden) { menuCat(false); $('#btn-cat').focus(); }
   });
   document.addEventListener('click', function (e) {
     var t = e.target, b = t.closest('[data-fav]');
@@ -211,9 +208,8 @@
       if (visao === 'favoritos') desenhar();
       return;
     }
-    if (t.closest('[data-limpar]')) { zerar(); if (visao === 'favoritos' && t.closest('#vazio')) visao = 'produtos'; filtrou(); }
+    if (t.closest('[data-limpar]')) { zerar(); if (visao === 'favoritos' && t.closest('#vazio')) visao = 'indicacoes'; filtrou(); }
     if (t.id === 'menu' || t.closest('[data-fechar]') || t.closest('#menu a')) $('#menu').close();
-    if (!t.closest('.menu-cat') || t.closest('#lista-cat a')) menuCat(false);
     // clicar de novo no mesmo endereço também reaplica a visão
     var a = t.closest('a[href^="#"]');
     if (a && a.getAttribute('href') === location.hash) rota();
@@ -231,26 +227,26 @@
   }).then(function (d) {
     dados = d;
     d.produtos.forEach(function (p) { p._busca = limpo(p.nome + ' ' + nomeCat(p.categoria)); });
-    var links = d.categorias.map(function (c) { return '<a href="#cat-' + esc(c.id) + '">' + esc(c.nome) + '</a>'; }).join('');
-    $$('[data-lista-cat]').forEach(function (n) { n.innerHTML = links + '<a href="#produtos">Todos os produtos</a>'; });
-    $('#cats').innerHTML = d.categorias.map(function (c) {
+    $('#cats').innerHTML = '<a href="#indicacoes" data-cat="indicacoes">' + ic('c-todas') + '<span>Todas</span></a>' +
+      '<a href="#mais-procurados" data-cat="mais-procurados">' + ic('i-trofeu') + '<span>Mais procurados</span></a>' + d.categorias.map(function (c) {
       var id = document.getElementById('c-' + c.id) ? c.id : 'todas';
       return '<a href="#cat-' + esc(c.id) + '" data-cat="' + esc(c.id) + '">' + ic('c-' + id) + '<span>' + esc(c.nome) + '</span></a>';
-    }).join('') + '<a href="#produtos" data-cat="">' + ic('c-todas') + '<span>Todas as Categorias</span></a>';
+    }).join('');
     $('#f-cat').insertAdjacentHTML('beforeend', d.categorias.map(function (c) { return '<option value="' + esc(c.id) + '">' + esc(c.nome) + '</option>'; }).join(''));
     $$('[data-atualizado]').forEach(function (n) { n.textContent = 'Atualizado em ' + dia() + '.'; });
-    $('#g-ofertas').innerHTML = ordenar(d.produtos.filter(function (p) { return p.desconto; }), 'desconto').slice(0, 10).map(card).join('');
-    $('#g-ranking').innerHTML = ordenar(d.produtos.filter(function (p) { return p.ranking; }), 'ranking').slice(0, 10).map(mini).join('');
-    montarAlta();
+    montarHome();
+    // no catálogo, as escolhidas da página inicial aparecem primeiro
+    var escolhidas = $$('#home [data-id]').map(function (n) { return n.dataset.id; });
+    d.produtos = escolhidas.map(produto).concat(d.produtos.filter(function (p) { return escolhidas.indexOf(p.id) < 0; }));
     contaFavs();
     setas();
     rota(true);
   }).catch(function (e) {
     console.error(e);
-    $('#home').hidden = $('#lista').hidden = true;
+    $('#home').hidden = $('#catalogo').hidden = true;
     $('#aviso').hidden = false;
     $('#aviso').textContent = location.protocol === 'file:'
-      ? 'Os produtos só aparecem com o site publicado na hospedagem (ou em um servidor local). Veja o README.'
-      : 'Não foi possível carregar os produtos. Atualize a página para tentar de novo.';
+      ? 'As indicações só aparecem com o site publicado na hospedagem (ou em um servidor local). Veja o README.'
+      : 'Não foi possível carregar as indicações. Atualize a página para tentar de novo.';
   });
 })();
