@@ -28,13 +28,100 @@
     },
     {
       "id": "veiculos",
-      "nome": "Acessórios para Veículos"
+      "nome": "Para o carro"
     },
     {
       "id": "moda",
-      "nome": "Acessórios de Moda"
+      "nome": "Para levar com você"
     }
   ],
+  "curadoria": {
+    "hoje": {
+      "id": "MLBU5380290850",
+      "titulo": "Quarto de Guerra para Mulheres",
+      "frase": "Um convite a separar um lugar e um tempo do dia para orar pela sua casa e pelas pessoas que você ama."
+    },
+    "secoes": [
+      {
+        "id": "orar",
+        "titulo": "Para sua oração diária",
+        "itens": [
+          {
+            "id": "MLB47188269",
+            "titulo": "Livro das Orações Católicas",
+            "frase": "Para ter as orações sempre à mão."
+          },
+          {
+            "id": "MLB20616987",
+            "titulo": "Bíblia Pastoral",
+            "frase": "Para ler a Palavra um pouco a cada dia."
+          },
+          {
+            "id": "MLB35948295",
+            "titulo": "Terço de São Bento",
+            "frase": "Para acompanhar sua oração do dia."
+          },
+          {
+            "id": "MLB68984706",
+            "titulo": "Meu Dia a Dia com Maria 2027",
+            "frase": "Para caminhar o ano inteiro com Nossa Senhora."
+          }
+        ]
+      },
+      {
+        "id": "familia",
+        "titulo": "Para fortalecer a família",
+        "itens": [
+          {
+            "id": "MLBU739564079",
+            "titulo": "Imagem da Sagrada Família",
+            "frase": "Para lembrar quem guarda a sua casa."
+          },
+          {
+            "id": "MLBU3565007842",
+            "titulo": "Oratório de Nossa Senhora Aparecida",
+            "frase": "Para ter um cantinho de oração em casa."
+          },
+          {
+            "id": "MLBU744645820",
+            "titulo": "Imagem de Nossa Senhora Aparecida",
+            "frase": "Para receber a família com a presença da Mãe."
+          },
+          {
+            "id": "MLB51039474",
+            "titulo": "Crucifixo de madeira",
+            "frase": "Para deixar a fé à vista na parede de casa."
+          }
+        ]
+      },
+      {
+        "id": "presentear",
+        "titulo": "Para presentear com fé",
+        "itens": [
+          {
+            "id": "MLB61964315",
+            "titulo": "Medalha de São Bento",
+            "frase": "Um presente pequeno para usar todos os dias."
+          },
+          {
+            "id": "MLBU3667221231",
+            "titulo": "Chaveiro de Nossa Senhora Aparecida",
+            "frase": "Para quem você ama levar a fé por onde for."
+          },
+          {
+            "id": "MLBU5297448939",
+            "titulo": "Mini Jesus e Maria",
+            "frase": "Um carinho para a mesa de quem precisa de paz."
+          },
+          {
+            "id": "MLBU5166437915",
+            "titulo": "Camiseta de Nossa Senhora Aparecida",
+            "frase": "Para vestir a devoção no dia a dia."
+          }
+        ]
+      }
+    ]
+  },
   "produtos": [
     {
       "id": "MLB79999762",

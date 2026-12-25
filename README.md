@@ -66,9 +66,16 @@ Abra com o Bloco de Notas ou pelo editor da Hostinger. Guarde uma cópia antes. 
 
 Se os produtos sumirem depois de uma edição, quase sempre é vírgula ou aspas faltando. Cole o conteúdo em https://jsonlint.com para achar a linha.
 
-## Faixa EM ALTA
+## 4. Página inicial (curadoria)
 
-A faixa se monta sozinha com até 12 produtos que tenham `ranking` no `products.json`, do 1º lugar em diante. Para tirar um produto dela, coloque `null` no `ranking` dele.
+A página inicial mostra 13 itens escolhidos, definidos na parte `curadoria` do `products.json`:
+
+- `hoje`: a indicação em destaque.
+- `secoes`: "Para sua oração diária", "Para fortalecer a família" e "Para presentear com fé", com 4 itens cada.
+
+Cada item tem `id` (o mesmo do produto na lista), `titulo` (curto) e `frase` (uma linha sobre para que serve). Foto, preço e link vêm do produto. Para trocar um item, mude os três campos. Se o produto sair da lista, ele também some da página inicial.
+
+O catálogo completo, com busca, filtros e favoritos, abre em **Indicações** ou em **Ver todas as indicações**. "Mais procurados" usa o `ranking`, que vem das listas de mais vendidos do Mercado Livre.
 
 ## Google Analytics
 
