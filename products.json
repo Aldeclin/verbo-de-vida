@@ -1,0 +1,1420 @@
+{
+  "atualizado_em": "2026-12-25",
+  "fonte": "Mercado Livre",
+  "categorias": [
+    {
+      "id": "estatuetas",
+      "nome": "Estatuetas"
+    },
+    {
+      "id": "esculturas",
+      "nome": "Esculturas"
+    },
+    {
+      "id": "joias",
+      "nome": "Joias e Bijuterias"
+    },
+    {
+      "id": "livros",
+      "nome": "Livros"
+    },
+    {
+      "id": "camisetas",
+      "nome": "Camisetas"
+    },
+    {
+      "id": "festas",
+      "nome": "Festas e Lembrancinhas"
+    },
+    {
+      "id": "veiculos",
+      "nome": "Acessórios para Veículos"
+    },
+    {
+      "id": "moda",
+      "nome": "Acessórios de Moda"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "MLB79999762",
+      "nome": "Kit 3 Mini Estátuas Jesus Cristo Segurando Coração 5 cm",
+      "categoria": "estatuetas",
+      "preco": 19.0,
+      "preco_original": 39.9,
+      "desconto": 52,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": {
+        "posicao": 1,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_626916-MLA116832805010_092026-O.webp",
+      "link": "https://meli.la/2GKjQkh"
+    },
+    {
+      "id": "MLBU5365293327",
+      "nome": "Kit 5 Mini Jesus Sentado 4 cm Lembrancinha Religiosa",
+      "categoria": "estatuetas",
+      "preco": 23.27,
+      "preco_original": 69.9,
+      "desconto": 66,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": {
+        "posicao": 2,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_822854-MLA117213865864_102026-O-kit-5-mini-jesus-sentado-4cm-lembrancinha-religiosa-3d-mesa.webp",
+      "link": "https://meli.la/2eCiEPn"
+    },
+    {
+      "id": "MLBU5367074667",
+      "nome": "Kit 5 Mini Jesus Sentado Decoração Computador Prateleira",
+      "categoria": "estatuetas",
+      "preco": 33.9,
+      "preco_original": 39.89,
+      "desconto": 15,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 3,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_880886-MLB119233779565_102026-O-kit-5-mini-jesus-sentado-decoracao-computador-prateleira.webp",
+      "link": "https://meli.la/1tv7qfS"
+    },
+    {
+      "id": "MLBU5593643997",
+      "nome": "Mini Jesus 5 cm Faixa Vermelha e Maria Sentada em Miniatura",
+      "categoria": "estatuetas",
+      "preco": 22.8,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 4,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_883826-MLB118273840694_102026-O-mini-jesus-5cm-faixa-vermelha-e-maria-sentada-em-miniatura.webp",
+      "link": "https://meli.la/2UH2nRr"
+    },
+    {
+      "id": "MLBU5200316728",
+      "nome": "Kit 12 Santinhas Nossa Senhora Aparecida Dupla Face",
+      "categoria": "estatuetas",
+      "preco": 36.9,
+      "preco_original": 69.99,
+      "desconto": 47,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 5,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_787605-MLB117656931001_092026-O-kit-12-santinha-nossa-senhora-aparecida-dupla-face-linda.webp",
+      "link": "https://meli.la/2FeuwYV"
+    },
+    {
+      "id": "MLBU5949702357",
+      "nome": "Kit 5 Mini Jesus Sentado 3,5 cm Decorativo para Monitor",
+      "categoria": "estatuetas",
+      "preco": 24.98,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": {
+        "posicao": 6,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_954215-MLB122099789633_112026-O-kit-5-mini-jesus-sentado-35-cm-decorativo-religiosa-monitor.webp",
+      "link": "https://meli.la/292i4Qx"
+    },
+    {
+      "id": "MLBU5368889674",
+      "nome": "Mini Jesus Sentado Decoração Religiosa Lembrancinha Presente",
+      "categoria": "estatuetas",
+      "preco": 51.5,
+      "preco_original": 77.4,
+      "desconto": 33,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 8,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_706903-MLB117775170944_102026-O-mini-jesus-sentado-decoracao-religiosa-lembrancinha-presente.webp",
+      "link": "https://meli.la/2uTS2AQ"
+    },
+    {
+      "id": "MLBU5560681625",
+      "nome": "Kit 10 Mini Jesus Sentado para Monitor e Prateleira",
+      "categoria": "estatuetas",
+      "preco": 179.9,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 9,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_732782-MLB118971922039_102026-O-mini-jesus-sentado-monitor-computador-prateleira-decoracao.webp",
+      "link": "https://meli.la/2n18bRt"
+    },
+    {
+      "id": "MLBU5348781957",
+      "nome": "Mini Jesus Sentado Computador Prateleira Carro Decoração",
+      "categoria": "estatuetas",
+      "preco": 19.99,
+      "preco_original": 39.99,
+      "desconto": 50,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 11,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_603581-MLB122124588325_112026-O-mini-jesus-sentado-computador-prateleira-carro-decoracao.webp",
+      "link": "https://meli.la/2YvwFuH"
+    },
+    {
+      "id": "MLB79313326",
+      "nome": "Mini Jesus Sentado com Coração 5 cm Decoração Religiosa",
+      "categoria": "estatuetas",
+      "preco": 19.0,
+      "preco_original": 30.9,
+      "desconto": 38,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 12,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_719946-MLA117893435999_092026-O.webp",
+      "link": "https://meli.la/1hKpJwR"
+    },
+    {
+      "id": "MLBU5297448939",
+      "nome": "Mini Jesus 5 cm e Maria 5 cm Sentados Decorativo",
+      "categoria": "estatuetas",
+      "preco": 25.56,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 13,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_689516-MLB116851049446_092026-O-mini-jesus-5cm-e-maria-5cm-sentados-decorativo.webp",
+      "link": "https://meli.la/1udavJi"
+    },
+    {
+      "id": "MLBU5121810052",
+      "nome": "Boneco Jesus Cristo Sentado para Decoração Religiosa",
+      "categoria": "estatuetas",
+      "preco": 14.59,
+      "preco_original": 34.6,
+      "desconto": 57,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 16,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_734216-MLB117246586107_092026-O-boneco-jesus-cristo-sentado-para-decoracao-religiosa.webp",
+      "link": "https://meli.la/1j9GAAC"
+    },
+    {
+      "id": "MLBU5364842477",
+      "nome": "Kit 5 Mini Jesus Sentado Lembrancinha Religiosa",
+      "categoria": "estatuetas",
+      "preco": 38.19,
+      "preco_original": 59.9,
+      "desconto": 36,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": {
+        "posicao": 17,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_851510-MLB118968601461_102026-O-kit-5-mini-jesus-sentado-lembrancinha-religiosa-cristao.webp",
+      "link": "https://meli.la/2PUvs7G"
+    },
+    {
+      "id": "MLBU5807256493",
+      "nome": "Kit 5 Mini Jesus e 5 Maria Boneco Sentado Decoração Casa",
+      "categoria": "estatuetas",
+      "preco": 63.9,
+      "preco_original": 78.9,
+      "desconto": 19,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": {
+        "posicao": 20,
+        "lista": "Estatuetas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_816388-MLB121134425411_112026-O-kit-5-mini-jesus-e-5-maria-boneco-sentado-decoracao-casa.webp",
+      "link": "https://meli.la/2FY3vc4"
+    },
+    {
+      "id": "MLBU744645820",
+      "nome": "Imagem Nossa Senhora Aparecida 24 cm Manto Trabalhado Strass",
+      "categoria": "esculturas",
+      "preco": 54.0,
+      "preco_original": 69.39,
+      "desconto": 22,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 2,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_930080-MLB106788471628_022026-O-imagem-nossa-senhora-aparecida-24cm-manto-trabalhado-strass.webp",
+      "link": "https://meli.la/1i4EPz6"
+    },
+    {
+      "id": "MLBU777652376",
+      "nome": "Nossa Senhora Aparecida 22 cm Gesso Católico Bordado Dourado",
+      "categoria": "esculturas",
+      "preco": 59.0,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 3,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_735458-MLB115914400724_092026-O-nossa-senhora-aparecida-22cm-gesso-catolico-bordado-dourado.webp",
+      "link": "https://meli.la/2GJ4q5X"
+    },
+    {
+      "id": "MLBU3979808661",
+      "nome": "Kit 3 Nossa Senhora Aparecida Painel Carro Enfeite Colante",
+      "categoria": "esculturas",
+      "preco": 19.99,
+      "preco_original": 45.99,
+      "desconto": 56,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 4,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_678879-MLB111026936352_052026-O-kit-3-nossa-senhora-aparecida-painel-carro-enfeite-colante.webp",
+      "link": "https://meli.la/2GvW2e5"
+    },
+    {
+      "id": "MLB45398335",
+      "nome": "Escultura Religiosa Sagrada Família Resina Artesanato Charleaux",
+      "categoria": "esculturas",
+      "preco": 199.98,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+10 mil vendidos",
+      "ranking": {
+        "posicao": 5,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_852661-MLA100029961045_122025-O.webp",
+      "link": "https://meli.la/1a49wvz"
+    },
+    {
+      "id": "MLB80529246",
+      "nome": "Kit 3 Cruzes de Madeira Coração de Jesus",
+      "categoria": "esculturas",
+      "preco": 39.79,
+      "preco_original": 49.9,
+      "desconto": 20,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": {
+        "posicao": 7,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_901955-MLA119282195179_102026-O.webp",
+      "link": "https://meli.la/1G7iDsg"
+    },
+    {
+      "id": "MLBU3559026463",
+      "nome": "Kit 2 Imagens Nossa Senhora Aparecida Painel Carro Dupla Face",
+      "categoria": "esculturas",
+      "preco": 21.51,
+      "preco_original": 23.9,
+      "desconto": 10,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 8,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_978238-MLB122612455482_122026-O-kit-2-imagem-nossa-senhora-aparecida-painel-carro-dupla-face.webp",
+      "link": "https://meli.la/2337Atu"
+    },
+    {
+      "id": "MLBU739564079",
+      "nome": "Imagem Sagrada Família Manto Flor Azul Dourada Gesso 20 cm",
+      "categoria": "esculturas",
+      "preco": 59.0,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": {
+        "posicao": 9,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_846588-MLB71295243725_082023-O-imagem-sagrada-familia-manto-flor-azul-dourada-gesso-20-cm.webp",
+      "link": "https://meli.la/2zZyk2d"
+    },
+    {
+      "id": "MLBU3939095581",
+      "nome": "Nossa Senhora Aparecida Gesso Pérolas 15 cm Branca Imagem",
+      "categoria": "esculturas",
+      "preco": 26.4,
+      "preco_original": 40.0,
+      "desconto": 34,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 10,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_775337-MLB111300820908_052026-O-nossa-senhora-aparecida-gesso-perolas-15cm-branca-imagem.webp",
+      "link": "https://meli.la/2Syd6Nr"
+    },
+    {
+      "id": "MLBU3565007842",
+      "nome": "Nicho Oratório Capela Nossa Senhora Aparecida 10 cm Imagem",
+      "categoria": "esculturas",
+      "preco": 24.6,
+      "preco_original": 25.9,
+      "desconto": 5,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": {
+        "posicao": 11,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_685881-MLB118140369018_102026-O-nicho-oratorio-capela-nossa-senhora-aparecida-10cm-imagem.webp",
+      "link": "https://meli.la/1Zu7biz"
+    },
+    {
+      "id": "MLB72223866",
+      "nome": "Imagem Sagrada Família Dourada 30 cm",
+      "categoria": "esculturas",
+      "preco": 92.03,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 12,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_670854-MLA112757191665_062026-O.webp",
+      "link": "https://meli.la/2vTdtq3"
+    },
+    {
+      "id": "MLB79974734",
+      "nome": "Escultura Porta-Terço Nossa Senhora Branca",
+      "categoria": "esculturas",
+      "preco": 21.29,
+      "preco_original": 24.27,
+      "desconto": 12,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": {
+        "posicao": 13,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_904356-MLA116787872296_092026-O.webp",
+      "link": "https://meli.la/1pvhXia"
+    },
+    {
+      "id": "MLBU1766484254",
+      "nome": "Imagem Sagrada Família Manto Branco Detalhes em Dourado 20 cm",
+      "categoria": "esculturas",
+      "preco": 27.9,
+      "preco_original": 39.9,
+      "desconto": 30,
+      "condicao": "com cupom",
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": {
+        "posicao": 14,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_951596-MLB117212872600_102026-O-imagem-sagrada-familia-manto-branco-detalhes-em-dourado-20cm.webp",
+      "link": "https://meli.la/1Bso6Re"
+    },
+    {
+      "id": "MLBU3014382831",
+      "nome": "Kit 2 Nossa Senhora Aparecida Painel Carro Fita Dupla Face",
+      "categoria": "esculturas",
+      "preco": 16.96,
+      "preco_original": 30.24,
+      "desconto": 43,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 15,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_822020-MLB121210094749_112026-O-kit-2-nossa-senhora-aparecida-painel-carro-fita-dupla-face.webp",
+      "link": "https://meli.la/19FpLRm"
+    },
+    {
+      "id": "MLBU3428843478",
+      "nome": "Imagem Nossa Senhora Aparecida Painel Carro Fita Dupla Face",
+      "categoria": "esculturas",
+      "preco": 19.1,
+      "preco_original": 29.9,
+      "desconto": 36,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 16,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_952251-MLB92202421966_092025-O-imagem-nossa-senhora-aparecida-painel-carro-fita-dupla-face.webp",
+      "link": "https://meli.la/2J9titi"
+    },
+    {
+      "id": "MLB51039474",
+      "nome": "Crucifixo de Madeira e Metal Medalha São Bento 23 cm",
+      "categoria": "esculturas",
+      "preco": 30.16,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": {
+        "posicao": 17,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_991515-MLA112017141266_062026-O.webp",
+      "link": "https://meli.la/2w83GzD"
+    },
+    {
+      "id": "MLBU5525901661",
+      "nome": "Kit 12 Nossa Senhora Aparecida Painel Carro Dupla Face",
+      "categoria": "esculturas",
+      "preco": 35.15,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": {
+        "posicao": 18,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_862524-MLB119618545545_102026-O-kit-12-nossa-senhora-aparecida-painel-carro-dupla-face.webp",
+      "link": "https://meli.la/1n7dNpY"
+    },
+    {
+      "id": "MLBU4153808539",
+      "nome": "Mini Pia de Água Benta Espírito Santo 11 cm de Parede",
+      "categoria": "esculturas",
+      "preco": 22.79,
+      "preco_original": 24.99,
+      "desconto": 8,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 20,
+        "lista": "Esculturas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_744543-MLB117475950098_102026-O-mini-pia-de-agua-benta-espirito-santo-11cm-pendurar-parede.webp",
+      "link": "https://meli.la/1eKq9ci"
+    },
+    {
+      "id": "MLB35948295",
+      "nome": "Terço São Bento em Hematita Cruz Medalhas Prata Velha",
+      "categoria": "joias",
+      "preco": 16.99,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_957993-MLA110789634278_052026-O.webp",
+      "link": "https://meli.la/1nRTPxP"
+    },
+    {
+      "id": "MLBU601832275",
+      "nome": "Corrente Terço Católico Cordão Masculino Rosário Aço Inox",
+      "categoria": "joias",
+      "preco": 29.99,
+      "preco_original": 32.9,
+      "desconto": 8,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_863654-MLB122810572511_112026-O-corrente-terco-catolico-cordao-masculino-rosario-aco-inox.webp",
+      "link": "https://meli.la/2Sy16q4"
+    },
+    {
+      "id": "MLBU749931160",
+      "nome": "Terço Católico Banhado a Ouro 18k 60 cm Masculino e Feminino",
+      "categoria": "joias",
+      "preco": 33.9,
+      "preco_original": 49.99,
+      "desconto": 32,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_970841-MLB87921964696_072025-O-terco-catolico-banhado-a-ouro-18k-60cm-masculino-e-feminino.webp",
+      "link": "https://meli.la/33hZPoJ"
+    },
+    {
+      "id": "MLBU3310791289",
+      "nome": "Colar Medalha de São Bento Corrente Feminina Aço Inoxidável",
+      "categoria": "joias",
+      "preco": 25.12,
+      "preco_original": 39.9,
+      "desconto": 37,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_940941-MLB88926241520_082025-O-colar-medalha-de-sao-bento-corrente-feminina-aco-inoxidavel.webp",
+      "link": "https://meli.la/2cPwk9m"
+    },
+    {
+      "id": "MLBU3843044968",
+      "nome": "Pulseira Masculina São Bento Aço Inox Religiosa Proteção",
+      "categoria": "joias",
+      "preco": 35.99,
+      "preco_original": 49.9,
+      "desconto": 27,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_847997-MLB107766501948_032026-O-pulseira-masculina-sao-bento-aco-inox-religiosa-protecao.webp",
+      "link": "https://meli.la/1Qwg5at"
+    },
+    {
+      "id": "MLBU5171706883",
+      "nome": "Pulseira Nossa Senhora com Medalha Religiosa Aço Inox",
+      "categoria": "joias",
+      "preco": 24.62,
+      "preco_original": 26.72,
+      "desconto": 7,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_872009-MLB117695561617_092026-O-pulseira-nossa-senhora-com-medalha-religiosa-aco-inox.webp",
+      "link": "https://meli.la/1eMMRQs"
+    },
+    {
+      "id": "MLB61964315",
+      "nome": "Medalha Pingente São Bento Dupla Face Inox 316L Prateado",
+      "categoria": "joias",
+      "preco": 24.41,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_885849-MLA97277577864_112025-O.webp",
+      "link": "https://meli.la/1bvfU9C"
+    },
+    {
+      "id": "MLBU1147399685",
+      "nome": "Kit 3 Pulseiras Masculinas de Couro Medalha São Bento",
+      "categoria": "joias",
+      "preco": 54.53,
+      "preco_original": 77.9,
+      "desconto": 30,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_973981-MLB119833601655_102026-O-pulseira-masculina-de-couro-medalha-sao-bento-kit-c03.webp",
+      "link": "https://meli.la/15XrzDu"
+    },
+    {
+      "id": "MLBU3880027245",
+      "nome": "Corrente Masculina Prata 925 com Pingente Cruz",
+      "categoria": "joias",
+      "preco": 52.9,
+      "preco_original": 99.9,
+      "desconto": 47,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+10 mil vendidos",
+      "ranking": {
+        "posicao": 1,
+        "lista": "Pingentes"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_788308-MLB109241869882_042026-O-corrente-cordao-prata-925-masculina-legitima-pingente-cruz.webp",
+      "link": "https://meli.la/2Z7EXVe"
+    },
+    {
+      "id": "MLBU5167212195",
+      "nome": "Corrente Masculina Prata 925 com Pingente Crucifixo",
+      "categoria": "joias",
+      "preco": 46.2,
+      "preco_original": 70.0,
+      "desconto": 34,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 2,
+        "lista": "Pingentes"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_959240-MLB117914821405_092026-O-corrente-prata-masculina-925-legitima-pingente-crucifixo.webp",
+      "link": "https://meli.la/1E38Cp6"
+    },
+    {
+      "id": "MLBU5288162484",
+      "nome": "Pulseira Bracelete Pai Nosso Oração Aço Inox",
+      "categoria": "joias",
+      "preco": 24.09,
+      "preco_original": 39.9,
+      "desconto": 39,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 2,
+        "lista": "Pulseiras e Braceletes"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_934501-MLB118113536501_092026-O-pulseira-bracelete-pai-nosso-oracao-aco-inox-religioso.webp",
+      "link": "https://meli.la/1PqgFqu"
+    },
+    {
+      "id": "MLB65361493",
+      "nome": "Corrente Masculina Aço Inox Banhada a Ouro 18k + Pulseira e Pingente Crucifixo",
+      "categoria": "joias",
+      "preco": 27.65,
+      "preco_original": 39.5,
+      "desconto": 30,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+10 mil vendidos",
+      "ranking": {
+        "posicao": 3,
+        "lista": "Pingentes"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_889078-MLA106134008204_022026-O.webp",
+      "link": "https://meli.la/2okVWU4"
+    },
+    {
+      "id": "MLB60737459",
+      "nome": "Corrente Masculina Grumet Aço Inox Crucifixo Prateada 60 cm",
+      "categoria": "joias",
+      "preco": 19.5,
+      "preco_original": 39.0,
+      "desconto": 50,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+10 mil vendidos",
+      "ranking": {
+        "posicao": 5,
+        "lista": "Pingentes"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_999534-MLA117273762651_092026-O.webp",
+      "link": "https://meli.la/1QXmy7n"
+    },
+    {
+      "id": "MLB20616987",
+      "nome": "Bíblia Pastoral - Capa Cristal - Edição Especial - Paulus Editora - Capa Mole",
+      "categoria": "livros",
+      "preco": 34.5,
+      "preco_original": 46.99,
+      "desconto": 26,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+50 mil vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_666486-MLU77230619578_072024-O.webp",
+      "link": "https://meli.la/17aqziS"
+    },
+    {
+      "id": "MLB19264394",
+      "nome": "Bíblia Sagrada - Capa Eucaristia - Editora Ave-Maria (2020)",
+      "categoria": "livros",
+      "preco": 86.98,
+      "preco_original": 148.89,
+      "desconto": 41,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+10 mil vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_818292-MLU78863450682_092024-O.webp",
+      "link": "https://meli.la/2yL99ts"
+    },
+    {
+      "id": "MLB19910454",
+      "nome": "Bíblia Zíper Média Marrom - Editora Ave-Maria - Capa Mole",
+      "categoria": "livros",
+      "preco": 70.24,
+      "preco_original": 110.04,
+      "desconto": 36,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+10 mil vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_934714-MLB74221432337_012024-O.webp",
+      "link": "https://meli.la/2VD658C"
+    },
+    {
+      "id": "MLB19264734",
+      "nome": "Bíblia Sagrada - Capa Maria - Editora Ave-Maria - Capa Dura",
+      "categoria": "livros",
+      "preco": 65.94,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_621688-MLU78800725370_092024-O.webp",
+      "link": "https://meli.la/2MoFD9v"
+    },
+    {
+      "id": "MLB20760345",
+      "nome": "Bíblia Pastoral - Zíper - Marrom - Paulus Editora - Capa Mole",
+      "categoria": "livros",
+      "preco": 106.04,
+      "preco_original": 149.99,
+      "desconto": 29,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_772921-MLU74993925660_032024-O.webp",
+      "link": "https://meli.la/1A9m39Q"
+    },
+    {
+      "id": "MLB19406948",
+      "nome": "Catecismo da Igreja Católica (grande) - CNBB - Edições Loyola - Capa Mole",
+      "categoria": "livros",
+      "preco": 76.99,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_614580-MLU77443604823_072024-O.webp",
+      "link": "https://meli.la/12Wkpd5"
+    },
+    {
+      "id": "MLB19776608",
+      "nome": "Bíblia do Peregrino - Encadernado - Paulus Editora - Capa Dura",
+      "categoria": "livros",
+      "preco": 109.96,
+      "preco_original": 135.18,
+      "desconto": 18,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_937342-MLU71567284269_092023-O.webp",
+      "link": "https://meli.la/2P7t616"
+    },
+    {
+      "id": "MLB47188269",
+      "nome": "O livro das orações católicas - Gloriam, Maquinaria Dei - Capa Dura",
+      "categoria": "livros",
+      "preco": 39.59,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_764928-MLA82804565692_032025-O.webp",
+      "link": "https://meli.la/1FarC6D"
+    },
+    {
+      "id": "MLBU2630678423",
+      "nome": "Livro Eu, Minha Ansiedade e Deus - Controlando Sua Mente e Encontrando Paz - Penkal",
+      "categoria": "livros",
+      "preco": 17.9,
+      "preco_original": 30.9,
+      "desconto": 42,
+      "condicao": "com cupom",
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": {
+        "posicao": 1,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_656126-MLB113404822964_072026-O-livro-eu-minha-ansiedade-e-deus-controlando-sua-mente-e-encontrando-paz-em-meio-ao-caos-interior-penkal-isabelle-alves.webp",
+      "link": "https://meli.la/1XLLnzF"
+    },
+    {
+      "id": "MLBU3449178674",
+      "nome": "Livro Devocional de Toda Garota - Isabelle S. Alves",
+      "categoria": "livros",
+      "preco": 32.9,
+      "preco_original": 49.1,
+      "desconto": 32,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": {
+        "posicao": 3,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_771176-MLB95516946054_102025-O-livro-devocional-de-toda-garota-isabelle-s-alves-baseado-na-biblia.webp",
+      "link": "https://meli.la/1hmKAmx"
+    },
+    {
+      "id": "MLBU4394852228",
+      "nome": "Livro Eu, Minha Ansiedade e Deus - Abner Bueno - Editora Penkal",
+      "categoria": "livros",
+      "preco": 21.9,
+      "preco_original": 29.9,
+      "desconto": 26,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+50 vendidos",
+      "ranking": {
+        "posicao": 4,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_927393-MLB123652691443_122026-O-livro-eu-minha-ansiedade-e-deus-abner-bueno-editora-penkal.webp",
+      "link": "https://meli.la/2j5RPh2"
+    },
+    {
+      "id": "MLBU1750330061",
+      "nome": "Ortodoxia - G. K. Chesterton - Texto Integral - Capa Dura",
+      "categoria": "livros",
+      "preco": 22.9,
+      "preco_original": 34.9,
+      "desconto": 34,
+      "condicao": "com cupom",
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": {
+        "posicao": 5,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_663074-MLB77740970191_072024-O-ortodoxia-capa-dura-g-k-chesterton-texto-integral.webp",
+      "link": "https://meli.la/2NXoBiR"
+    },
+    {
+      "id": "MLBU3506875563",
+      "nome": "Bíblia Infantil dos Meninos Corajosos",
+      "categoria": "livros",
+      "preco": 17.9,
+      "preco_original": 30.6,
+      "desconto": 41,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": {
+        "posicao": 7,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_971052-MLB96038210399_102025-O-biblia-infantil-dos-meninos-corajosos.webp",
+      "link": "https://meli.la/2844LTm"
+    },
+    {
+      "id": "MLBU5380290850",
+      "nome": "Livro Quarto de Guerra para Mulheres - Oração que Protege",
+      "categoria": "livros",
+      "preco": 17.36,
+      "preco_original": 25.6,
+      "desconto": 32,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+50 vendidos",
+      "ranking": {
+        "posicao": 6,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_885102-MLB118638504109_102026-O-livro-quarto-de-guerra-para-mulheres-oracao-que-protege.webp",
+      "link": "https://meli.la/15Ry3wX"
+    },
+    {
+      "id": "MLBU3781935038",
+      "nome": "Livro Enoque Revelado - O Segredo dos Anjos Caídos e a Chave para a Guerra Espiritual",
+      "categoria": "livros",
+      "preco": 29.9,
+      "preco_original": 44.4,
+      "desconto": 32,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": {
+        "posicao": 9,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_909483-MLB112816699429_062026-O-livro-enoque-revelado-o-segredo-dos-anjos-caidos-e-a-chave-para-a-guerra-espiritual.webp",
+      "link": "https://meli.la/1w3mVAq"
+    },
+    {
+      "id": "MLBU5730697424",
+      "nome": "Livro Eu, Minhas Lutas Internas e Deus na Prática - Estela Costa",
+      "categoria": "livros",
+      "preco": 19.0,
+      "preco_original": 28.2,
+      "desconto": 32,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+25 vendidos",
+      "ranking": {
+        "posicao": 10,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_680283-MLB118690140952_102026-O-livro-eu-minhas-lutas-internas-e-deus-na-pratica-estela-cost.webp",
+      "link": "https://meli.la/1CjSrSV"
+    },
+    {
+      "id": "MLBU3661404178",
+      "nome": "Como Deus Transforma Lutas em Vitórias - Equipe Teológica Penkal",
+      "categoria": "livros",
+      "preco": 20.9,
+      "preco_original": 29.9,
+      "desconto": 30,
+      "condicao": "com cupom",
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": {
+        "posicao": 11,
+        "lista": "Livros Físicos Penkal"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_850447-MLB115860319616_092026-O-como-deus-transforma-lutas-em-vitorias-as-lutas-te-quebram-mas-deus-te-reconstroi-mais-forte-equipe-teologica-penkal.webp",
+      "link": "https://meli.la/1RkchJj"
+    },
+    {
+      "id": "MLB68984706",
+      "nome": "Meu Dia a Dia com Maria 2027 - Edrian Josué Pasini - Editora Vozes",
+      "categoria": "livros",
+      "preco": 19.0,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 3,
+        "lista": "Revistas"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_886941-MLA111107687879_052026-O.webp",
+      "link": "https://meli.la/2csawYm"
+    },
+    {
+      "id": "MLBU3829561681",
+      "nome": "Camiseta Oversized A Tua Graça Fé Religião Camisa Algodão",
+      "categoria": "camisetas",
+      "preco": 39.9,
+      "preco_original": 99.9,
+      "desconto": 60,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_652797-MLB108412867097_032026-O-camiseta-oversized-a-tua-graca-fe-religiao-camisa-algodao.webp",
+      "link": "https://meli.la/1fX1eDf"
+    },
+    {
+      "id": "MLBU5166437915",
+      "nome": "Camiseta T-shirt Feminina Nossa Senhora Aparecida Católica",
+      "categoria": "camisetas",
+      "preco": 69.9,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_740403-MLB117670439983_092026-O-camiseta-tshirt-feminina-nossa-senhora-aparecida-catolica.webp",
+      "link": "https://meli.la/1xxvUdx"
+    },
+    {
+      "id": "MLBU4676968988",
+      "nome": "Camiseta Premium Unissex Nossa Senhora Imaculada Lançamento",
+      "categoria": "camisetas",
+      "preco": 33.7,
+      "preco_original": 54.9,
+      "desconto": 38,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_926050-MLB114530436440_082026-O-camiseta-premium-unissex-nossa-senhora-imaculada-lancamento.webp",
+      "link": "https://meli.la/1Jud4fy"
+    },
+    {
+      "id": "MLBU3872929896",
+      "nome": "Kit 2 Camisetas Casal Católico Maria José Algodão Cristã",
+      "categoria": "camisetas",
+      "preco": 66.93,
+      "preco_original": 119.9,
+      "desconto": 44,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_955227-MLB121875367316_122026-O-kit-2-camisetas-casal-catolico-maria-jose-algodao-crista.webp",
+      "link": "https://meli.la/1ZcXYnn"
+    },
+    {
+      "id": "MLBU4016310071",
+      "nome": "Camiseta Nossa Senhora Aparecida Algodão Premium Católica",
+      "categoria": "camisetas",
+      "preco": 60.0,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_608316-MLB114557746195_072026-O-camiseta-nossa-senhora-aparecida-algodao-premium-catolica.webp",
+      "link": "https://meli.la/2eWxVQD"
+    },
+    {
+      "id": "MLBU5360986242",
+      "nome": "Camiseta São Bento Católica Unissex Religiosa Fé e Proteção",
+      "categoria": "camisetas",
+      "preco": 44.9,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_962368-MLB116960987370_092026-O-camiseta-sao-bento-catolica-unissex-religiosa-fe-e-protecao.webp",
+      "link": "https://meli.la/23rZ9kG"
+    },
+    {
+      "id": "MLBU3872929910",
+      "nome": "Camiseta São José Castíssimo Moda Católica Unissex Algodão",
+      "categoria": "camisetas",
+      "preco": 49.9,
+      "preco_original": 59.9,
+      "desconto": 16,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_848590-MLB123710439375_122026-O-camiseta-sao-jose-castissimo-moda-catolica-unissex-algodao.webp",
+      "link": "https://meli.la/2f52Rp2"
+    },
+    {
+      "id": "MLBU4741721562",
+      "nome": "Camiseta São Miguel Arcanjo Oração Católica Blusa Religiosa",
+      "categoria": "camisetas",
+      "preco": 29.9,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_804955-MLB117758839303_092026-O-camiseta-sao-miguel-arcanjo-oracao-catolica-blusa-religiosa.webp",
+      "link": "https://meli.la/2S4XAa6"
+    },
+    {
+      "id": "MLBU1404786605",
+      "nome": "Convite Padrinhos de Batismo com Mini Terço Cruz Católico",
+      "categoria": "festas",
+      "preco": 39.99,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+5 mil vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_711936-MLB83387426236_042025-O-convite-padrinhos-de-batismo-com-mini-terco-cruz-catolico.webp",
+      "link": "https://meli.la/19DGWnV"
+    },
+    {
+      "id": "MLBU1442182352",
+      "nome": "Kit Presente Religioso Cristão",
+      "categoria": "festas",
+      "preco": 15.99,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_770187-MLB95594526773_102025-O-kit-presente-religioso-evangelica-catolica-cristao-igreja.webp",
+      "link": "https://meli.la/1NusX5q"
+    },
+    {
+      "id": "MLBU1715910267",
+      "nome": "Lembrancinha Garrafinha de Vidro com Rolha Terço Católico",
+      "categoria": "festas",
+      "preco": 72.0,
+      "preco_original": 78.9,
+      "desconto": 8,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_999689-MLB116371616027_082026-O-lembrancinha-garrafinha-de-vidro-com-rolha-terco-catolico.webp",
+      "link": "https://meli.la/2xajUA6"
+    },
+    {
+      "id": "MLBU3805823774",
+      "nome": "Kit Presente Religioso Católico Mãe Madrinha Avós Proteção",
+      "categoria": "festas",
+      "preco": 49.97,
+      "preco_original": 78.97,
+      "desconto": 36,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_731088-MLB113204990297_062026-O-kit-presente-religioso-catolico-mae-madrinha-avos-protecao.webp",
+      "link": "https://meli.la/23qxtiQ"
+    },
+    {
+      "id": "MLBU1431362206",
+      "nome": "20 Bottons com Mini Terço São Tarcísio",
+      "categoria": "festas",
+      "preco": 72.99,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_873427-MLA105574560719_012026-O-20-bottons-com-mini-terco-sao-tarcisio.webp",
+      "link": "https://meli.la/2xX8UmN"
+    },
+    {
+      "id": "MLBU4470613710",
+      "nome": "30 Lembrancinhas Católicas Coração Santos Religiosos Igreja",
+      "categoria": "festas",
+      "preco": 58.0,
+      "preco_original": 66.9,
+      "desconto": 13,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_766048-MLB115906148644_092026-O-30-lembrancinhas-catolicas-coracao-santos-religiosos-igreja.webp",
+      "link": "https://meli.la/2NFFSeH"
+    },
+    {
+      "id": "MLBU3992715961",
+      "nome": "Tijolinho Decoração Nossa Senhora Aparecida",
+      "categoria": "festas",
+      "preco": 28.99,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_749489-MLB112157700907_052026-O-tijolinho-decoracao-fe-catolica-nossa-s-aparecida.webp",
+      "link": "https://meli.la/29fDjTL"
+    },
+    {
+      "id": "MLBU729763973",
+      "nome": "10 Garrafinhas Nossa Senhora Aparecida 60 ml + Tercinhos",
+      "categoria": "festas",
+      "preco": 77.9,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_835674-MLB75374540684_042024-O-10-garrafinhas-nossa-senhora-aparecida-60-ml-tercinhos-.webp",
+      "link": "https://meli.la/1w54XGb"
+    },
+    {
+      "id": "MLBU750383355",
+      "nome": "Adesivo Nossa Senhora Aparecida para Carro 29 x 20 cm",
+      "categoria": "veiculos",
+      "preco": 22.7,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_644838-MLB74491666810_022024-O-adesivo-nossa-senhora-aparece-carro-impressao-dig-29x-20-cm.webp",
+      "link": "https://meli.la/1yJt5Gg"
+    },
+    {
+      "id": "MLB2120831994",
+      "nome": "Adesivo Religioso Nossa Senhora Aparecida para Moto e Carro",
+      "categoria": "veiculos",
+      "preco": 29.62,
+      "preco_original": 32.69,
+      "desconto": 9,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_693461-MLB114020897738_072026-O.webp",
+      "link": "https://meli.la/2gDakdZ"
+    },
+    {
+      "id": "MLBU2132258098",
+      "nome": "Adesivo Santa Nossa Senhora para Vidro de Carro e Caminhão",
+      "categoria": "veiculos",
+      "preco": 24.7,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_887683-MLB91916952864_092025-O-adesivo-santa-nossa-senhora-para-vidro-de-carro-e-caminhao.webp",
+      "link": "https://meli.la/1paPB7D"
+    },
+    {
+      "id": "MLB25861253",
+      "nome": "Adesivo Automotivo São Bento Resinado Color 12 cm",
+      "categoria": "veiculos",
+      "preco": 35.5,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+500 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_956858-MLA99558357908_122025-O.webp",
+      "link": "https://meli.la/2XSJ6jT"
+    },
+    {
+      "id": "MLBU4754391533",
+      "nome": "Adesivo 3D Medalha de São Bento Prata 5 cm",
+      "categoria": "veiculos",
+      "preco": 23.99,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_882826-MLB114938936718_082026-O-adesivo-3d-medalha-de-sao-bento-prata-5-cm.webp",
+      "link": "https://meli.la/1xjyveg"
+    },
+    {
+      "id": "MLBU3798820096",
+      "nome": "Adesivo Carro Moto Nossa Senhora Aparecida Resinado 3D",
+      "categoria": "veiculos",
+      "preco": 19.0,
+      "preco_original": 24.97,
+      "desconto": 23,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_958877-MLB122512942763_112026-O-adesivo-carro-moto-nossa-senhora-aparecida-resinado-3d.webp",
+      "link": "https://meli.la/2Yks96t"
+    },
+    {
+      "id": "MLBU3883413145",
+      "nome": "Kit 2 Adesivo Carro Moto São Bento e Nossa Senhora Aparecida",
+      "categoria": "veiculos",
+      "preco": 26.12,
+      "preco_original": 33.48,
+      "desconto": 21,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_674126-MLB120608126988_112026-O-kit-2-adesivo-carro-moto-sao-bento-e-nossa-senhora-aparecida.webp",
+      "link": "https://meli.la/1vYppo4"
+    },
+    {
+      "id": "MLBU3950336741",
+      "nome": "Chaveiro Católico Nossa Senhora Padre Cícero São Bento",
+      "categoria": "veiculos",
+      "preco": 9.95,
+      "preco_original": 19.9,
+      "desconto": 50,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_651052-MLB111470678899_052026-O-chaveiro-catolico-nossa-senhora-padre-cicero-sao-bento.webp",
+      "link": "https://meli.la/2XNvbbH"
+    },
+    {
+      "id": "MLB5317882934",
+      "nome": "Adesivo para Carro Para-brisa Nunca Foi Sorte, Sempre Foi Deus",
+      "categoria": "veiculos",
+      "preco": 19.0,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+1000 vendidos",
+      "ranking": {
+        "posicao": 12,
+        "lista": "Stickers"
+      },
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_613919-MLB118854637759_102026-O-adesivo-para-carro-parabrisa-nunca-foi-sorte-sempre-foi-deus.webp",
+      "link": "https://meli.la/2EsKYY8"
+    },
+    {
+      "id": "MLBU3667221231",
+      "nome": "Chaveiro Católico Nossa Senhora Aparecida Dourado",
+      "categoria": "moda",
+      "preco": 29.61,
+      "preco_original": 32.9,
+      "desconto": 10,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_854919-MLB101767580823_122025-O-chaveiro-catolico-nossa-senhora-aparecida-dourado.webp",
+      "link": "https://meli.la/1DPbo9V"
+    },
+    {
+      "id": "MLB42199129",
+      "nome": "Chaveiro Proteção com Miniaturas e Medalha de São Bento",
+      "categoria": "moda",
+      "preco": 33.9,
+      "preco_original": 51.59,
+      "desconto": 34,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_727522-MLA79889414074_102024-O.webp",
+      "link": "https://meli.la/2KHo36W"
+    },
+    {
+      "id": "MLBU2765773586",
+      "nome": "30 Chaveiros São Bento Medalha Metal Frente e Verso Católico",
+      "categoria": "moda",
+      "preco": 37.99,
+      "preco_original": 39.99,
+      "desconto": 5,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_726904-MLB76979678438_062024-O-30-chaveiros-sao-bento-medalha-metal-frente-e-verso-catolico.webp",
+      "link": "https://meli.la/18wgft6"
+    },
+    {
+      "id": "MLB37496483",
+      "nome": "Chaveiro Medalha São Bento Armazém Católico Metal Prata Velha 8 cm",
+      "categoria": "moda",
+      "preco": 19.0,
+      "preco_original": 48.16,
+      "desconto": 60,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_925917-MLA99604897646_122025-O.webp",
+      "link": "https://meli.la/2YM8qBx"
+    },
+    {
+      "id": "MLBU2799664875",
+      "nome": "Chaveiro Terço de Mão Pedra Hematita 8mm Medalha São Bento",
+      "categoria": "moda",
+      "preco": 29.9,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+100 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_691010-MLB80503873188_112024-O-chaveiro-terco-de-mao-pedra-hematita-8mm-medalha-sao-bento.webp",
+      "link": "https://meli.la/2FBARhE"
+    },
+    {
+      "id": "MLBU4203314775",
+      "nome": "Chaveiro Relicário São Bento Fé e Proteção - Incluso 2 Fotos",
+      "categoria": "moda",
+      "preco": 74.99,
+      "preco_original": 109.0,
+      "desconto": 31,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+50 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_856751-MLB114606923365_072026-O-chaveiro-relicario-sao-bento-fe-e-protecao-incluso-2-fotos.webp",
+      "link": "https://meli.la/1NchS6A"
+    },
+    {
+      "id": "MLB46541453",
+      "nome": "Chaveiro Dezena de São Bento Areia Ouro Velho",
+      "categoria": "moda",
+      "preco": 28.47,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+50 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_924921-MLA99623662678_122025-O.webp",
+      "link": "https://meli.la/1SVjm9c"
+    },
+    {
+      "id": "MLBU3236342964",
+      "nome": "Chaveiro Imagem Nossa Senhora Aparecida para Chave Abençoada",
+      "categoria": "moda",
+      "preco": 13.57,
+      "preco_original": null,
+      "desconto": null,
+      "consultado_em": "2026-12-25",
+      "vendidos": "+25 vendidos",
+      "ranking": null,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_657258-MLB85671961526_062025-O-chaveiro-imagem-nossa-senhora-aparecida-para-chave-abencoada.webp",
+      "link": "https://meli.la/1EASb8e"
+    }
+  ]
+}
